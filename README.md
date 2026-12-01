@@ -6,7 +6,7 @@ A curated collection of beautiful color palettes designed for designers and deve
 
 https://chromatic-colorpalette.vercel.app/
 
-## ✨ Features
+## --✨ Features
 
 - **Curated Selection**: 1415+ hand-picked palettes.
 - **Categorized**: Easily browse by themes like Dark, Light, Pastel, Vintage, and more.
