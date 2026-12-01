@@ -16,7 +16,7 @@ https://chromatic-colorpalette.vercel.app/
 
 ## 🛠️ Tech Stack
 
-- **[Vite](https://vitejs.dev/)** - Next Generation Frontend Tooling
+---**[Vite](https://vitejs.dev/)** - Next Generation Frontend Tooling
 - **[React](https://reactjs.org/)** - A JavaScript library for building user interfaces
 - **[TypeScript](https://www.typescriptlang.org/)** - Typed JavaScript at Any Scale
 - **[Tailwind CSS](https://tailwindcss.com/)** - Rapidly build modern websites without ever leaving your HTML
