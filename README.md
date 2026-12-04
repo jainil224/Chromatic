@@ -9,7 +9,7 @@ https://chromatic-colorpalette.vercel.app/
 ## ✨ Features
 
 - **Curated Selection**: 1415+ hand-picked palettes.
-- **Categorized**: Easily browse by themes like Dark, Light, Pastel, Vintage, and more.
+---**Categorized**: Easily browse by themes like Dark, Light, Pastel, Vintage, and more.
 - **Copy to Clipboard**: One-click hex code copying.
 - **Custom Palettes**: Create and save your own color combinations.
 - **Favorites**: Save your favorite palettes for quick access.
